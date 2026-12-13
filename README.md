@@ -41,7 +41,7 @@ cmake --build build-msvc --config Release
 
 ## Запуск
 
-Кожен процес — в окремому терміналі, з кореня проєкту:
+Кожен процес —в окремому терміналі, з кореня проєкту:
 
 ```powershell
 .\build\server.exe --port 50707
