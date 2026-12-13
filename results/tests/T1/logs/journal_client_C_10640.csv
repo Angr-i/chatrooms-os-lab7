@@ -1,0 +1,5 @@
+time,pid,role,client_id,request_or_event,operation,result,object_id
+2026-12-13 15:48:50.672,10640,client,C,1,HELLO,OK,
+2026-12-13 15:48:50.672,10640,client,C,2,PROBE,OK,tokC
+2026-12-13 15:48:51.371,10640,client,C,3,QUIT,OK,
+2026-12-13 15:48:51.371,10640,client,C,-,DISCONNECT,EOF,

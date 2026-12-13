@@ -1,0 +1,5 @@
+time,pid,role,client_id,request_or_event,operation,result,object_id
+2026-12-13 15:48:52.377,18520,client,B,1,HELLO,OK,
+2026-12-13 15:48:52.378,18520,client,B,2,SEND,ERR_CONFLICT,M4
+2026-12-13 15:48:52.378,18520,client,B,3,QUIT,OK,
+2026-12-13 15:48:52.378,18520,client,B,-,DISCONNECT,EOF,

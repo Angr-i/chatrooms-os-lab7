@@ -1,0 +1,2 @@
+time,pid,role,client_id,request_or_event,operation,result,object_id
+2026-12-13 15:48:53.776,21412,client,A,1,HELLO,ERR_DUPLICATE,

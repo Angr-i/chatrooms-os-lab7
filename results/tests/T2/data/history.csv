@@ -1,0 +1,4 @@
+seq,msg_id,room,client,text,time
+1,M1,study,A,Hello,2026-12-13 15:48:52.011
+2,M2,study,B,Reply,2026-12-13 15:48:52.011
+3,M3,dev,C,Code,2026-12-13 15:48:52.026

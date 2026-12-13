@@ -1,0 +1,7 @@
+time,pid,role,client_id,request_or_event,operation,result,object_id
+2026-12-13 15:48:52.643,40456,history,-,-,START,OK,D:\Coding\OC\lab_7\results\tests\T3\data/history.csv
+2026-12-13 15:48:53.147,40456,history,A,1,SAVE,ACK,X1
+2026-12-13 15:48:53.147,40456,history,B,2,SAVE,ACK,X2
+2026-12-13 15:48:53.147,40456,history,-,3,GET,OK,study
+2026-12-13 15:48:53.152,40456,history,-,-,END,OK,
+2026-12-13 15:48:53.152,40456,history,-,-,EXIT,OK,2

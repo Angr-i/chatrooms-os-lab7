@@ -1,0 +1,6 @@
+time,pid,role,client_id,request_or_event,operation,result,object_id
+2026-12-13 15:48:52.011,31672,client,B,1,HELLO,OK,
+2026-12-13 15:48:52.011,31672,client,B,2,JOIN,OK,study
+2026-12-13 15:48:52.011,31672,client,B,EVT,MESSAGE,RECEIVED,M1
+2026-12-13 15:48:52.012,31672,client,B,3,SEND,OK,M2
+2026-12-13 15:48:52.339,31672,client,B,4,HISTORY,ERR_CONFLICT,dev
