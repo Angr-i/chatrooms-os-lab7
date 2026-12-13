@@ -1,0 +1,9 @@
+JOIN study
+EXPECT OK
+SIGNAL t3_B_ready
+WAIT_SIG t3_go
+SEND X2 study FromB
+EXPECT OK X2
+WAIT_EVT EVT;MESSAGE;study;X1;A
+SIGNAL t3_B_done
+WAIT_SIG t3_end

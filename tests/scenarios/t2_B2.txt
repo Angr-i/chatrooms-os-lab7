@@ -1,0 +1,4 @@
+# T2, крок 4: повторне підключення B не відновлює членство
+SEND M4 study Bye
+EXPECT ERR CONFLICT
+SIGNAL t2_B2_done

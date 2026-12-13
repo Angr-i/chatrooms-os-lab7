@@ -1,0 +1,9 @@
+# T5: розрив клієнта B без QUIT
+JOIN study
+EXPECT OK
+SIGNAL t5_A_ready
+WAIT_EVT EVT;LEAVE;study;B
+SEND T5M1 study AfterCrash
+EXPECT OK T5M1
+SIGNAL t5_A_done
+WAIT_SIG t5_C_done

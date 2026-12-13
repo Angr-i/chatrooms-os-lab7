@@ -1,0 +1,16 @@
+# T6: завершення HistoryService
+JOIN study
+EXPECT OK
+PROBE before
+EXPECT OK before
+SIGNAL t6_A_ready
+WAIT_SIG t6_killed
+PROBE after
+EXPECT ERR HELPER_ERROR
+SEND H1 study Lost
+EXPECT ERR HELPER_ERROR
+HISTORY study
+EXPECT ERR HELPER_ERROR
+JOIN dev
+EXPECT OK
+SIGNAL t6_A_done

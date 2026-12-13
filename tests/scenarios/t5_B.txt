@@ -1,0 +1,8 @@
+WAIT_SIG t5_A_ready
+WAIT_SIG t5_C_ready
+JOIN study
+EXPECT OK
+JOIN dev
+EXPECT OK
+SIGNAL t5_B_ready
+WAIT_SIG t5_never 60000

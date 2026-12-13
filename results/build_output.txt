@@ -1,0 +1,5 @@
+﻿g++ -> build/history.exe
+g++ -> build/server.exe
+g++ -> build/client.exe
+Готово: build/server.exe, build/client.exe, build/history.exe
+

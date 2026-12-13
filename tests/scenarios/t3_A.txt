@@ -1,0 +1,10 @@
+# T3: A і B майже одночасно надсилають у study, C перевіряє історію
+JOIN study
+EXPECT OK
+SIGNAL t3_A_ready
+WAIT_SIG t3_go
+SEND X1 study FromA
+EXPECT OK X1
+WAIT_EVT EVT;MESSAGE;study;X2;B
+SIGNAL t3_A_done
+WAIT_SIG t3_end

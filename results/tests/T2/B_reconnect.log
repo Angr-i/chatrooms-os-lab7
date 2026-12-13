@@ -1,0 +1,10 @@
+[B] клієнт PID 18520
+[B] -> REQ;1;B;HELLO
+[B] <- RES;1;OK;B;30152
+[B] під'єднано, PID сервера 30152
+[B] -> REQ;2;B;SEND;M4;study;Bye
+[B] <- RES;2;ERR;CONFLICT
+[B] -> REQ;3;B;QUIT
+[B] <- RES;3;OK;BYE
+[B] з'єднання закрито (EOF)
+[B] SCRIPT PASS

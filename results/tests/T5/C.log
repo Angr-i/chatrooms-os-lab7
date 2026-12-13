@@ -1,0 +1,21 @@
+[C] клієнт PID 7472
+[C] -> REQ;1;C;HELLO
+[C] <- RES;1;OK;C;23896
+[C] під'єднано, PID сервера 23896
+[C] -> REQ;2;C;JOIN;dev
+[C] <- RES;2;OK;dev;C
+[C] -> REQ;3;C;JOIN;study
+[C] <- RES;3;OK;study;A,C
+[C] <- EVT;JOIN;study;B
+[C] <- EVT;JOIN;dev;B
+[C] <- EVT;LEAVE;dev;B
+[C] <- EVT;LEAVE;study;B
+[C] <- EVT;MESSAGE;study;T5M1;A;AfterCrash
+[C] -> REQ;4;C;LEAVE;study
+[C] <- RES;4;OK;study
+[C] -> REQ;5;C;JOIN;study
+[C] <- RES;5;OK;study;A,C
+[C] -> REQ;6;C;QUIT
+[C] <- RES;6;OK;BYE
+[C] з'єднання закрито (EOF)
+[C] SCRIPT PASS

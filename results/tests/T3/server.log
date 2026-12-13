@@ -1,0 +1,24 @@
+[server] ChatServer PID 13236
+[server] HistoryService запущено, PID 40456 (2 анонімні канали)
+[server] слухаю 127.0.0.1:50707 (команди консолі: state, quit)
+[server] нове з'єднання #1
+[server] A #1 HELLO A -> OK
+[server] A #2 JOIN study -> OK
+[server] нове з'єднання #2
+[server] нове з'єднання #3
+[server] B #1 HELLO B -> OK
+[server] C #1 HELLO C -> OK
+[server] B #2 JOIN study -> OK
+[server] C #2 JOIN study -> OK
+[server] A #3 SEND X1 -> OK
+[server] B #3 SEND X2 -> OK
+[server] C #3 HISTORY study -> OK
+[server] B #4 QUIT -> OK
+[server] A #4 QUIT -> OK
+[server] C #4 QUIT -> OK
+[server] клієнт B від'єднався: QUIT, членство в 1 кімн. вилучено
+[server] клієнт C від'єднався: QUIT, членство в 1 кімн. вилучено
+[server] клієнт A від'єднався: QUIT, членство в 1 кімн. вилучено
+[server] зупинка: закриваю з'єднання
+[server] HistoryService (PID 40456) завершився з кодом 0
+[server] завершено

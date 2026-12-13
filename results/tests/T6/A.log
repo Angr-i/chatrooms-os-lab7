@@ -1,0 +1,20 @@
+[A] клієнт PID 4472
+[A] -> REQ;1;A;HELLO
+[A] <- RES;1;OK;A;132
+[A] під'єднано, PID сервера 132
+[A] -> REQ;2;A;JOIN;study
+[A] <- RES;2;OK;study;A
+[A] -> REQ;3;A;PROBE;before
+[A] <- RES;3;OK;before
+[A] -> REQ;4;A;PROBE;after
+[A] <- RES;4;ERR;HELPER_ERROR
+[A] -> REQ;5;A;SEND;H1;study;Lost
+[A] <- RES;5;ERR;HELPER_ERROR
+[A] -> REQ;6;A;HISTORY;study
+[A] <- RES;6;ERR;HELPER_ERROR
+[A] -> REQ;7;A;JOIN;dev
+[A] <- RES;7;OK;dev;A,C
+[A] -> REQ;8;A;QUIT
+[A] <- RES;8;OK;BYE
+[A] з'єднання закрито (EOF)
+[A] SCRIPT PASS

@@ -1,0 +1,14 @@
+[C] клієнт PID 6748
+[C] -> REQ;1;C;HELLO
+[C] <- RES;1;OK;C;132
+[C] під'єднано, PID сервера 132
+[C] -> REQ;2;C;JOIN;dev
+[C] <- RES;2;OK;dev;C
+[C] <- EVT;JOIN;dev;A
+[C] -> REQ;3;C;PROBE;c_after
+[C] <- RES;3;ERR;HELPER_ERROR
+[C] -> REQ;4;C;QUIT
+[C] <- EVT;LEAVE;dev;A
+[C] <- RES;4;OK;BYE
+[C] з'єднання закрито (EOF)
+[C] SCRIPT PASS

@@ -1,0 +1,4 @@
+[A] клієнт PID 21412
+[A] -> REQ;1;A;HELLO
+[A] <- RES;1;ERR;DUPLICATE
+[A] HELLO відхилено: ERR DUPLICATE

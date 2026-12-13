@@ -1,0 +1,26 @@
+[server] ChatServer PID 23896
+[server] HistoryService запущено, PID 10592 (2 анонімні канали)
+[server] слухаю 127.0.0.1:50707 (команди консолі: state, quit)
+[server] нове з'єднання #1
+[server] нове з'єднання #2
+[server] A #1 HELLO A -> OK
+[server] C #1 HELLO C -> OK
+[server] C #2 JOIN dev -> OK
+[server] A #2 JOIN study -> OK
+[server] C #3 JOIN study -> OK
+[server] нове з'єднання #3
+[server] B #1 HELLO B -> OK
+[server] B #2 JOIN study -> OK
+[server] B #3 JOIN dev -> OK
+[server] клієнт B від'єднався: RECV_ERROR WSA 10054 (An existing connection was forcibly closed by the remote host), членство в 2 кімн. вилучено
+[server] A #3 SEND T5M1 -> OK
+[server] C #4 LEAVE study -> OK
+[server] C #5 JOIN study -> OK
+[server] C #6 QUIT -> OK
+[server] A #4 QUIT -> OK
+[server] клієнт A від'єднався: QUIT, членство в 1 кімн. вилучено
+[server] клієнт C від'єднався: QUIT, членство в 2 кімн. вилучено
+[server] стан: з'єднань 0, клієнти:; dev=[]; study=[]; повідомлень 1
+[server] зупинка: закриваю з'єднання
+[server] HistoryService (PID 10592) завершився з кодом 0
+[server] завершено

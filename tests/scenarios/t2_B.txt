@@ -1,0 +1,16 @@
+# T2, клієнт B (буде примусово завершений тестом без QUIT)
+WAIT_SIG t2_A_joined
+JOIN study
+EXPECT OK
+SIGNAL t2_B_joined
+WAIT_EVT EVT;MESSAGE;study;M1;A;Hello
+SEND M2 study Reply
+EXPECT OK M2
+SIGNAL t2_B_sentM2
+WAIT_SIG t2_C_sentM3
+NO_EVT ;M3; 300
+WAIT_SIG t2_A_hist
+HISTORY dev
+EXPECT ERR CONFLICT
+SIGNAL t2_B_ready
+WAIT_SIG t2_never 60000

@@ -1,0 +1,7 @@
+﻿Name        ProcessId ParentProcessId
+----        --------- ---------------
+client.exe      10640           26596
+client.exe      14032           26596
+client.exe      26764           26596
+history.exe      6140            9916
+server.exe       9916           26596

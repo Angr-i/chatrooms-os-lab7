@@ -1,0 +1,35 @@
+[server] ChatServer PID 22604
+[server] HistoryService запущено, PID 4064 (2 анонімні канали)
+[server] слухаю 127.0.0.1:50707 (команди консолі: state, quit)
+[server] нове з'єднання #1
+[server] нове з'єднання #2
+[server] A #1 HELLO A -> OK
+[server] B #1 HELLO B -> OK
+[server] A #0 ? -> ERR BAD_REQUEST
+[server] B #2 HELLO -> ERR BAD_STATE
+[server] A #2 FOO -> ERR UNKNOWN_OP
+[server] A #3 JOIN kitchen -> ERR NOT_FOUND
+[server] B #3 PROBE b1 -> OK
+[server] A #4 JOIN study -> OK
+[server] A #5 JOIN study -> ERR DUPLICATE
+[server] A #6 LEAVE dev -> ERR CONFLICT
+[server] A #7 SEND V1 -> ERR BAD_REQUEST
+[server] A #8 SEND V1 -> ERR NOT_FOUND
+[server] A #9 SEND V1 -> OK
+[server] A #10 SEND V1 -> ERR DUPLICATE
+[server] A #11 HISTORY study -> OK
+[server] A #1 PROBE repeated request_id -> ERR BAD_REQUEST
+[server] A #901 PROBE client_id mismatch -> ERR BAD_REQUEST
+[server] A #902 PROBE argument count -> ERR BAD_REQUEST
+[server] A #12 PROBE stillAlive -> OK
+[server] B #0 ? frame > 512 bytes -> ERR BAD_REQUEST
+[server] клієнт B від'єднався: FRAME_TOO_LONG
+[server] нове з'єднання #3
+[server] ? #1 HELLO A -> ERR DUPLICATE
+[server] клієнт #3 від'єднався: EOF
+[server] A #13 PROBE afterB -> OK
+[server] A #14 QUIT -> OK
+[server] клієнт A від'єднався: QUIT, членство в 1 кімн. вилучено
+[server] зупинка: закриваю з'єднання
+[server] HistoryService (PID 4064) завершився з кодом 0
+[server] завершено

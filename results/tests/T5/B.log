@@ -1,0 +1,8 @@
+[B] клієнт PID 30996
+[B] -> REQ;1;B;HELLO
+[B] <- RES;1;OK;B;23896
+[B] під'єднано, PID сервера 23896
+[B] -> REQ;2;B;JOIN;study
+[B] <- RES;2;OK;study;A,B,C
+[B] -> REQ;3;B;JOIN;dev
+[B] <- RES;3;OK;dev;B,C

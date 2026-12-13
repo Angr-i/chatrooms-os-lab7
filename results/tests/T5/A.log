@@ -1,0 +1,18 @@
+[A] клієнт PID 18828
+[A] -> REQ;1;A;HELLO
+[A] <- RES;1;OK;A;23896
+[A] під'єднано, PID сервера 23896
+[A] -> REQ;2;A;JOIN;study
+[A] <- RES;2;OK;study;A
+[A] <- EVT;JOIN;study;C
+[A] <- EVT;JOIN;study;B
+[A] <- EVT;LEAVE;study;B
+[A] -> REQ;3;A;SEND;T5M1;study;AfterCrash
+[A] <- RES;3;OK;T5M1
+[A] <- EVT;LEAVE;study;C
+[A] <- EVT;JOIN;study;C
+[A] -> REQ;4;A;QUIT
+[A] <- RES;4;OK;BYE
+[A] <- EVT;LEAVE;study;C
+[A] з'єднання закрито (EOF)
+[A] SCRIPT PASS

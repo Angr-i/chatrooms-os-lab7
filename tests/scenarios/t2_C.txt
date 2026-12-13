@@ -1,0 +1,10 @@
+# T2, клієнт C у dev
+JOIN dev
+EXPECT OK
+WAIT_SIG t2_B_sentM2
+SEND M3 dev Code
+EXPECT OK M3
+SIGNAL t2_C_sentM3
+WAIT_EVT EVT;JOIN;dev;A
+NO_EVT EVT;MESSAGE;study 200
+WAIT_SIG t2_A_done

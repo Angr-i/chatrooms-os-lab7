@@ -1,0 +1,5 @@
+﻿ОС: Майкрософт Windows 11 Pro (збірка 26300), нативно
+CPU: AMD Ryzen 5 7535HS with Radeon Graphics, логічних процесорів: 12
+RAM: 16067372 КБ
+Компілятор: g++.exe (Rev8, Built by MSYS2 project) 15.2.0, -O2 (build.ps1)
+Кількість PROBE на з'єднання: 50; повторів для кожного N: 10

@@ -1,0 +1,14 @@
+[B] клієнт PID 18604
+[B] -> REQ;1;B;HELLO
+[B] <- RES;1;OK;B;13236
+[B] під'єднано, PID сервера 13236
+[B] -> REQ;2;B;JOIN;study
+[B] <- RES;2;OK;study;A,B
+[B] <- EVT;JOIN;study;C
+[B] -> REQ;3;B;SEND;X2;study;FromB
+[B] <- EVT;MESSAGE;study;X1;A;FromA
+[B] <- RES;3;OK;X2
+[B] -> REQ;4;B;QUIT
+[B] <- RES;4;OK;BYE
+[B] з'єднання закрито (EOF)
+[B] SCRIPT PASS

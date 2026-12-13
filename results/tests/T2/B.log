@@ -1,0 +1,11 @@
+[B] клієнт PID 31672
+[B] -> REQ;1;B;HELLO
+[B] <- RES;1;OK;B;30152
+[B] під'єднано, PID сервера 30152
+[B] -> REQ;2;B;JOIN;study
+[B] <- RES;2;OK;study;A,B
+[B] <- EVT;MESSAGE;study;M1;A;Hello
+[B] -> REQ;3;B;SEND;M2;study;Reply
+[B] <- RES;3;OK;M2
+[B] -> REQ;4;B;HISTORY;dev
+[B] <- RES;4;ERR;CONFLICT

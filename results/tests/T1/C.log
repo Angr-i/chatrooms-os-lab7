@@ -1,0 +1,10 @@
+[C] клієнт PID 10640
+[C] -> REQ;1;C;HELLO
+[C] <- RES;1;OK;C;9916
+[C] під'єднано, PID сервера 9916
+[C] -> REQ;2;C;PROBE;tokC
+[C] <- RES;2;OK;tokC
+[C] -> REQ;3;C;QUIT
+[C] <- RES;3;OK;BYE
+[C] з'єднання закрито (EOF)
+[C] SCRIPT PASS

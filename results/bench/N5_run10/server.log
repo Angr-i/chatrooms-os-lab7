@@ -1,0 +1,12 @@
+﻿[server] ChatServer PID 18060
+[server] HistoryService запущено, PID 21160 (2 анонімні канали)
+[server] слухаю 127.0.0.1:50707 (команди консолі: state, quit)
+[server] клієнт L1 від'єднався: QUIT
+[server] клієнт L2 від'єднався: QUIT
+[server] клієнт L3 від'єднався: QUIT
+[server] клієнт L4 від'єднався: QUIT
+[server] клієнт L5 від'єднався: QUIT
+[server] зупинка: закриваю з'єднання
+[server] HistoryService (PID 21160) завершився з кодом 0
+[server] завершено
+

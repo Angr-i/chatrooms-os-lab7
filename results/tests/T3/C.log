@@ -1,0 +1,16 @@
+[C] клієнт PID 2024
+[C] -> REQ;1;C;HELLO
+[C] <- RES;1;OK;C;13236
+[C] під'єднано, PID сервера 13236
+[C] -> REQ;2;C;JOIN;study
+[C] <- RES;2;OK;study;A,B,C
+[C] <- EVT;MESSAGE;study;X1;A;FromA
+[C] <- EVT;MESSAGE;study;X2;B;FromB
+[C] -> REQ;3;C;HISTORY;study
+[C] <- RES;3;OK;study;X1|A|FromA,X2|B|FromB
+[C] -> REQ;4;C;QUIT
+[C] <- RES;4;OK;BYE
+[C] <- EVT;LEAVE;study;B
+[C] <- EVT;LEAVE;study;A
+[C] з'єднання закрито (EOF)
+[C] SCRIPT PASS

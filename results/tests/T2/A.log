@@ -1,0 +1,21 @@
+[A] клієнт PID 23620
+[A] -> REQ;1;A;HELLO
+[A] <- RES;1;OK;A;30152
+[A] під'єднано, PID сервера 30152
+[A] -> REQ;2;A;JOIN;study
+[A] <- RES;2;OK;study;A
+[A] <- EVT;JOIN;study;B
+[A] -> REQ;3;A;SEND;M1;study;Hello
+[A] <- RES;3;OK;M1
+[A] <- EVT;MESSAGE;study;M2;B;Reply
+[A] -> REQ;4;A;JOIN;dev
+[A] <- RES;4;OK;dev;A,C
+[A] -> REQ;5;A;HISTORY;dev
+[A] <- RES;5;OK;dev;M3|C|Code
+[A] <- EVT;LEAVE;study;B
+[A] -> REQ;6;A;HISTORY;study
+[A] <- RES;6;OK;study;M1|A|Hello,M2|B|Reply
+[A] -> REQ;7;A;QUIT
+[A] <- RES;7;OK;BYE
+[A] з'єднання закрито (EOF)
+[A] SCRIPT PASS

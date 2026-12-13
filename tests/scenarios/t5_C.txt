@@ -1,0 +1,14 @@
+JOIN dev
+EXPECT OK
+JOIN study
+EXPECT OK
+SIGNAL t5_C_ready
+WAIT_EVT EVT;LEAVE;dev;B
+WAIT_EVT EVT;LEAVE;study;B
+WAIT_EVT EVT;MESSAGE;study;T5M1;A
+# повторний вхід показує поточних учасників: B серед них немає
+LEAVE study
+EXPECT OK
+JOIN study
+EXPECT OK study;A,C
+SIGNAL t5_C_done

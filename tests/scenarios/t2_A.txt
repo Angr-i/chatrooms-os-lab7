@@ -1,0 +1,24 @@
+# T2, клієнт A. Крок 1: A і B у study
+JOIN study
+EXPECT OK
+SIGNAL t2_A_joined
+WAIT_SIG t2_B_joined
+SEND M1 study Hello
+EXPECT OK M1
+WAIT_EVT EVT;MESSAGE;study;M2;B;Reply
+# Крок 2: M3 у dev не доходить до A; після JOIN dev історія містить M3
+WAIT_SIG t2_C_sentM3
+NO_EVT ;M3; 300
+JOIN dev
+EXPECT OK
+HISTORY dev
+EXPECT OK dev;M3|C|Code
+SIGNAL t2_A_hist
+# Крок 3: B розірвав з'єднання без QUIT
+WAIT_EVT EVT;LEAVE;study;B
+SIGNAL t2_A_sawLeave
+# Крок 4
+WAIT_SIG t2_B2_done
+HISTORY study
+EXPECT OK study;M1|A|Hello,M2|B|Reply
+SIGNAL t2_A_done

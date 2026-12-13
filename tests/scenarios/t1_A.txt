@@ -1,0 +1,5 @@
+# T1: PROBE проходить TCP -> сервер -> pipe -> HistoryService і назад
+PROBE tokA
+EXPECT OK tokA
+SIGNAL t1_A_probed
+WAIT_SIG t1_release 30000

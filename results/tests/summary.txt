@@ -1,0 +1,6 @@
+﻿T1  PASS  процесів: 5; server PID 9916, history PID 6140 (PPID 9916); клієнти A/B/C PID 26764/14032/10640; PROBE: A->tokA, B->tokB, C->tokC
+T2  PASS  коди A/C/B': 0/0/0; history.csv: M1,M2,M3; сервер: код 0; HistoryService завершився з кодом 0: True
+T3  PASS  обидва SEND = OK; порядок history.csv: X1,X2; HISTORY у C: X1,X2; порядок подій у C: X1,X2
+T4  PASS  коди A/B: 0/0; повторний HELLO A -> код 3 (DUPLICATE); отримані помилки: BAD_REQUEST, BAD_STATE, CONFLICT, DUPLICATE, NOT_FOUND, UNKNOWN_OP; після помилок PROBE = OK
+T5  PASS  сервер: клієнт B від'єднався: RECV_ERROR WSA 10054 (An existing connection was forcibly closed by the remote host), членство в 2 кімн. вилучено; A і C отримали EVT;LEAVE і продовжили обмін; учасники study після розриву: A,C; стан: з'єднань 0, клієнти:; dev=[]; study=[]; повідомлень 1
+T6  PASS  history PID 28908 завершено; PROBE/SEND/HISTORY -> HELPER_ERROR, JOIN працює; відмова за 0,01 с без зависання; сервер завершився з кодом 0

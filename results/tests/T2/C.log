@@ -1,0 +1,14 @@
+[C] клієнт PID 27716
+[C] -> REQ;1;C;HELLO
+[C] <- RES;1;OK;C;30152
+[C] під'єднано, PID сервера 30152
+[C] -> REQ;2;C;JOIN;dev
+[C] <- RES;2;OK;dev;C
+[C] -> REQ;3;C;SEND;M3;dev;Code
+[C] <- RES;3;OK;M3
+[C] <- EVT;JOIN;dev;A
+[C] <- EVT;LEAVE;dev;A
+[C] -> REQ;4;C;QUIT
+[C] <- RES;4;OK;BYE
+[C] з'єднання закрито (EOF)
+[C] SCRIPT PASS

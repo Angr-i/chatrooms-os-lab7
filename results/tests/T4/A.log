@@ -1,0 +1,40 @@
+[A] клієнт PID 32880
+[A] -> REQ;1;A;HELLO
+[A] <- RES;1;OK;A;22604
+[A] під'єднано, PID сервера 22604
+[A] -> HELLOWORLD
+[A] <- RES;0;ERR;BAD_REQUEST
+[A] -> REQ;2;A;FOO;bar
+[A] <- RES;2;ERR;UNKNOWN_OP
+[A] -> REQ;3;A;JOIN;kitchen
+[A] <- RES;3;ERR;NOT_FOUND
+[A] -> REQ;4;A;JOIN;study
+[A] <- RES;4;OK;study;A
+[A] -> REQ;5;A;JOIN;study
+[A] <- RES;5;ERR;DUPLICATE
+[A] -> REQ;6;A;LEAVE;dev
+[A] <- RES;6;ERR;CONFLICT
+[A] -> REQ;7;A;SEND;V1;study;123456789012345678901234567890123456789012345678901234567890123456789012345678901
+[A] <- RES;7;ERR;BAD_REQUEST
+[A] -> REQ;8;A;SEND;V1;nowhere;Hi
+[A] <- RES;8;ERR;NOT_FOUND
+[A] -> REQ;9;A;SEND;V1;study;Hi
+[A] <- RES;9;OK;V1
+[A] -> REQ;10;A;SEND;V1;study;Again
+[A] <- RES;10;ERR;DUPLICATE
+[A] -> REQ;11;A;HISTORY;study
+[A] <- RES;11;OK;study;V1|A|Hi
+[A] -> REQ;1;A;PROBE;again
+[A] <- RES;1;ERR;BAD_REQUEST
+[A] -> REQ;901;B;PROBE;x
+[A] <- RES;901;ERR;BAD_REQUEST
+[A] -> REQ;902;A;PROBE
+[A] <- RES;902;ERR;BAD_REQUEST
+[A] -> REQ;12;A;PROBE;stillAlive
+[A] <- RES;12;OK;stillAlive
+[A] -> REQ;13;A;PROBE;afterB
+[A] <- RES;13;OK;afterB
+[A] -> REQ;14;A;QUIT
+[A] <- RES;14;OK;BYE
+[A] з'єднання закрито (EOF)
+[A] SCRIPT PASS
